@@ -9,7 +9,7 @@
 <br>
 
 ![Python](https://img.shields.io/badge/Primary_Script-Python-355C7D?style=for-the-badge&logo=python&logoColor=gold)
-![Java](https://img.shields.io/badge/Translating_Into-Java-6B1E2E?style=for-the-badge&logo=openjdk&logoColor=gold)
+![C++](https://img.shields.io/badge/Translating_Into-Java-6B1E2E?style=for-the-badge&logo=openjdk&logoColor=gold)
 ![Repository](https://img.shields.io/badge/Repository-The_Codex_of_Shree-8B6F47?style=for-the-badge)
 ![Consistency](https://img.shields.io/badge/Scholar's_Oath-Daily_Study-D4AF37?style=for-the-badge)
 
@@ -49,7 +49,7 @@ This repository is the living record of my journey as a **Computer Science Engin
 
 Two degrees. One goal: building the skills, discipline, and experience required to become a software engineer at a world-class product company.
 
-Most of my solutions are written in **Python**, with an expanding collection in **Java**, while my projects are built using **TypeScript**, **React**, and the modern web ecosystem.
+Most of my solutions are written in **Python**, with an expanding collection in **c++**, while my projects are built using **TypeScript**, **React**, and the modern web ecosystem.
 
 Rather than showcasing only polished outcomes, this repository documents consistent progress—algorithm practice, projects, experiments, and the lessons learned along the way.
 
@@ -64,6 +64,7 @@ Every commit is another page added to **The Codex of Shree**.
 |---|---|
 | 🐍 **Python** | Primary language for algorithms, data science, machine learning, and backend development |
 | ☕ **Java** | Coursework, object-oriented programming, and DSA practice |
+| 🗄️ **C++**  | Game Dev and Engine | 
 | 🌐 **Html/CSS/JavaScript** | Frontend tools for Building Websites |
 | ⚛️ **React / Vite / TypeScript** | Building modern, responsive frontend applications |
 | 🌐 **Node.js / Express** | Backend services, REST APIs, and server-side applications |
