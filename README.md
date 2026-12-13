@@ -132,14 +132,6 @@ Library             :: Ever Expanding
 
 # 🔥 The Living Archive — Activity & Streaks
 
-<div align="center">
-
-<br><br>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=shree-sai-lakshmi03&bg_color=0D0D0D&color=D4AF37&line=6B1E2E&point=F7F4EC&area=true&area_color=355C7D&title_color=D4AF37&hide_border=true" width="100%" alt="contribution activity graph"/>
-
-<br><br>
-
 **The Snake Devours the Scrolls**
 
 <picture>
